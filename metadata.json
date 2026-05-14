@@ -1,0 +1,8 @@
+{
+  "name": "VoiceText AI Assistant",
+  "description": "A professional AI chatbot with text and voice interaction powered by Gemini. Features real-time speech recognition and text-to-speech feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
